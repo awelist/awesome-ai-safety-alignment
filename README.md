@@ -70,6 +70,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Datasets
 
+- [ReSA Dataset (ICLR 2026)](https://huggingface.co/datasets/ByteDance-Seed/ReSA) – 80K synthetic safety alignment dataset implementing "Answer-Then-Check" reasoning for jailbreak defense ([Paper](https://arxiv.org/abs/2509.11629)).
 - [JailbreakBench](https://github.com/verazuo/jailbreakbench) – Evaluation dataset for jailbreak susceptibility.
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) – Multi-domain dataset for AI harm classification and safety testing.
 - [RealToxicityPrompts](https://allenai.org/data/real-toxicity-prompts) – Adversarial or harmful prompts used in robustness evaluation.
